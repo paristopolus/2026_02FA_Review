@@ -2462,6 +2462,7 @@ GameObject:
   - component: {fileID: 3388381031036237092}
   - component: {fileID: 1329165956812403725}
   - component: {fileID: 4167963044012593871}
+  - component: {fileID: 7752989798292817839}
   m_Layer: 8
   m_Name: MyPlayer
   m_TagString: Player
@@ -2498,7 +2499,7 @@ Animator:
   m_GameObject: {fileID: 9054958315166875354}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: d49c65de9fce66146b5d0e164b1f9d2d, type: 3}
-  m_Controller: {fileID: 9100000, guid: 40db3173a05ae3242b1c182a09b0a183, type: 2}
+  m_Controller: {fileID: 9100000, guid: 2d58cf98473374a478e688d5ce26e78c, type: 2}
   m_CullingMode: 1
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -2728,6 +2729,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   InteractiveRootObject: {fileID: 0}
   targetTag: Interactable
+--- !u!114 &7752989798292817839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9054958315166875354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be37a3e3e36483d4bbf3c8f7c7ae7df7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  animator: {fileID: 3162666848525610102}
 --- !u!1 &9218945768730627011
 GameObject:
   m_ObjectHideFlags: 0
